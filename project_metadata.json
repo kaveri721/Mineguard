@@ -1,0 +1,48 @@
+{
+  "name": "MineGuard-3D Enhanced",
+  "version": "2.0.0",
+  "description": "Professional AI-Powered Mining Safety Monitoring System with 3D Digital Twin",
+  "author": "Kaveri",
+  "created": "2025-11-25 07:52:24",
+  "features": [
+    "Multi-User Authentication System",
+    "Role-Based Access Control (Admin/User)",
+    "Real Mining Dataset Integration",
+    "AI-Powered Predictive Analytics",
+    "Video/Image CNN Detection",
+    "3D Interactive Digital Twin",
+    "Real-Time Sensor Monitoring",
+    "Voice & SMS Alerts",
+    "Multi-Mine Network Support",
+    "Automated PDF Reports",
+    "WebSocket Live Updates"
+  ],
+  "tech_stack": {
+    "frontend": [
+      "Streamlit",
+      "Plotly",
+      "Three.js",
+      "CSS3 Animations"
+    ],
+    "backend": [
+      "Python 3.9+",
+      "FastAPI",
+      "SQLAlchemy"
+    ],
+    "ml": [
+      "TensorFlow/Keras",
+      "Scikit-learn",
+      "OpenCV",
+      "YOLOv8"
+    ],
+    "database": [
+      "SQLite",
+      "Redis (optional)"
+    ],
+    "visualization": [
+      "Plotly Dash",
+      "Matplotlib",
+      "Seaborn"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment
+.env
+.venv
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+
+# Models
+trained_models/**/*.h5
+trained_models/**/*.pkl
+trained_models/**/*.joblib
+!trained_models/**/README.md
+
+# Datasets
+datasets/real/**/*
+datasets/processed/**/*
+!datasets/**/README.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Videos and large files
+*.mp4
+*.avi
+*.mov
+*.mkv
+uploads/

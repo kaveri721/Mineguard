@@ -1,0 +1,54 @@
+incident_id,mine_id,date,time,severity,type,casualties,description
+1,1,2024-10-15,14:30:00,High,Rockfall,0,Small rockfall in Tunnel A
+2,1,2024-10-18,09:15:00,Medium,Crack Detection,0,Structural crack detected in support beam
+3,2,2024-10-22,16:45:00,Critical,Major Rockfall,2,Significant rockfall in Level 3
+4,2,2024-10-25,11:20:00,Low,Debris,0,Minor debris accumulation
+5,3,2024-10-28,13:00:00,Medium,Loose Rocks,0,Unstable rocks identified near entrance
+6,1,2024-11-02,08:30:00,High,Rockfall,1,Rockfall during shift change
+7,2,2024-11-05,17:10:00,Medium,Crack Detection,0,New crack formation observed
+8,3,2024-11-08,10:45:00,Low,Debris,0,Routine debris removal required
+incident_id,mine_id,date,time,severity,type,casualties,description
+1,1,2024-10-15,14:30:00,High,Rockfall,0,Small rockfall in Tunnel A
+2,1,2024-10-18,09:15:00,Medium,Crack Detection,0,Structural crack detected in support beam
+3,2,2024-10-22,16:45:00,Critical,Major Rockfall,2,Significant rockfall in Level 3
+4,2,2024-10-25,11:20:00,Low,Debris,0,Minor debris accumulation
+5,3,2024-10-28,13:00:00,Medium,Loose Rocks,0,Unstable rocks identified near entrance
+6,1,2024-11-02,08:30:00,High,Rockfall,1,Rockfall during shift change
+7,2,2024-11-05,17:10:00,Medium,Crack Detection,0,New crack formation observed
+8,3,2024-11-08,10:45:00,Low,Debris,0,Routine debris removal required
+incident_id,mine_id,date,time,severity,type,casualties,description
+1,1,2024-10-15,14:30:00,High,Rockfall,0,Small rockfall in Tunnel A
+2,1,2024-10-18,09:15:00,Medium,Crack Detection,0,Structural crack detected in support beam
+3,2,2024-10-22,16:45:00,Critical,Major Rockfall,2,Significant rockfall in Level 3
+4,2,2024-10-25,11:20:00,Low,Debris,0,Minor debris accumulation
+5,3,2024-10-28,13:00:00,Medium,Loose Rocks,0,Unstable rocks identified near entrance
+6,1,2024-11-02,08:30:00,High,Rockfall,1,Rockfall during shift change
+7,2,2024-11-05,17:10:00,Medium,Crack Detection,0,New crack formation observed
+8,3,2024-11-08,10:45:00,Low,Debris,0,Routine debris removal required
+incident_id,mine_id,date,time,severity,type,casualties,description
+1,1,2024-10-15,14:30:00,High,Rockfall,0,Small rockfall in Tunnel A
+2,1,2024-10-18,09:15:00,Medium,Crack Detection,0,Structural crack detected in support beam
+3,2,2024-10-22,16:45:00,Critical,Major Rockfall,2,Significant rockfall in Level 3
+4,2,2024-10-25,11:20:00,Low,Debris,0,Minor debris accumulation
+5,3,2024-10-28,13:00:00,Medium,Loose Rocks,0,Unstable rocks identified near entrance
+6,1,2024-11-02,08:30:00,High,Rockfall,1,Rockfall during shift change
+7,2,2024-11-05,17:10:00,Medium,Crack Detection,0,New crack formation observed
+8,3,2024-11-08,10:45:00,Low,Debris,0,Routine debris removal required
+incident_id,mine_id,date,time,severity,type,casualties,description
+1,1,2024-10-15,14:30:00,High,Rockfall,0,Small rockfall in Tunnel A
+2,1,2024-10-18,09:15:00,Medium,Crack Detection,0,Structural crack detected in support beam
+3,2,2024-10-22,16:45:00,Critical,Major Rockfall,2,Significant rockfall in Level 3
+4,2,2024-10-25,11:20:00,Low,Debris,0,Minor debris accumulation
+5,3,2024-10-28,13:00:00,Medium,Loose Rocks,0,Unstable rocks identified near entrance
+6,1,2024-11-02,08:30:00,High,Rockfall,1,Rockfall during shift change
+7,2,2024-11-05,17:10:00,Medium,Crack Detection,0,New crack formation observed
+8,3,2024-11-08,10:45:00,Low,Debris,0,Routine debris removal required
+incident_id,mine_id,date,time,severity,type,casualties,description
+1,1,2024-10-15,14:30:00,High,Rockfall,0,Small rockfall in Tunnel A
+2,1,2024-10-18,09:15:00,Medium,Crack Detection,0,Structural crack detected in support beam
+3,2,2024-10-22,16:45:00,Critical,Major Rockfall,2,Significant rockfall in Level 3
+4,2,2024-10-25,11:20:00,Low,Debris,0,Minor debris accumulation
+5,3,2024-10-28,13:00:00,Medium,Loose Rocks,0,Unstable rocks identified near entrance
+6,1,2024-11-02,08:30:00,High,Rockfall,1,Rockfall during shift change
+7,2,2024-11-05,17:10:00,Medium,Crack Detection,0,New crack formation observed
+8,3,2024-11-08,10:45:00,Low,Debris,0,Routine debris removal required
